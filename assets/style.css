@@ -58,6 +58,7 @@ main{padding-top:clamp(32px,5vw,56px);padding-bottom:clamp(48px,6vw,80px)}
 h2{font:600 24px/1.25 var(--serif);margin:48px 0 6px}
 main>h2:first-child,.grid>div>h2:first-child{margin-top:0}
 h3{font:600 19px/1.35 var(--serif);margin:0 0 4px}
+h3.sub{margin:30px 0 2px}
 .lede{color:var(--muted);max-width:66ch;margin-bottom:8px}
 
 /* home body */
