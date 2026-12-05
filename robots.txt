@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kang-yu-xin.github.io/sitemap.xml
